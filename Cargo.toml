@@ -1,0 +1,4 @@
+[workspace]
+members = [
+    "ai_auto_coding/initial_ai"
+]

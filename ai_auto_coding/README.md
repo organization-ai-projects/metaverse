@@ -1,0 +1,1 @@
+objectif une ia capable de s'auto coder avec validation humaine par le développeur via des création de dossiers nouveaux pour chaque nouvelle version

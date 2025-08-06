@@ -1,0 +1,38 @@
+# Rust
+/target/
+**/*.rs.bk
+Cargo.lock
+
+# VSCode
+.vscode/
+*.code-workspace
+
+# Fichiers temporaires et logs
+*.log
+*.tmp
+*.swp
+*.swo
+*.bak
+.DS_Store
+Thumbs.db
+
+
+# Snapshots, historiques, artefacts IA
+ai_auto_coding/ai/*
+
+# Datasets privés (tout masquer)
+ai_auto_coding/datasets/*
+
+# Secrets éventuels
+.env
+.env.*
+
+# Exclure le code généré ou sensible (exemple)
+#ai_auto_coding/initial_ai/src/brain/mamba_brain.rs
+#ai_auto_coding/initial_ai/src/brain/universal_brain.rs
+
+# Autoriser le code source principal, la doc, la feuille de route, les configs
+!ai_auto_coding/initial_ai/src/**
+!ai_auto_coding/initial_ai/explain_project.md
+!Cargo.toml
+!README.md
